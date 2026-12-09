@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/keybase/go-keychain v0.0.1
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/tailscale/hujson v0.0.0-20260727124030-b80ff77dac4f
 	golang.org/x/net v0.63.0
 	golang.org/x/oauth2 v0.38.0
